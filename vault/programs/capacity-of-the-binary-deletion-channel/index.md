@@ -1,0 +1,33 @@
+---
+id: "prog:capacity-of-the-binary-deletion-channel"
+type: program
+slug: "capacity-of-the-binary-deletion-channel"
+title: "Capacity of the Binary Deletion Channel"
+category: "Cryptography, coding, information & optimization"
+discipline: "Computer Science"
+status: "live"
+url: "https://agi.alignment.id/p/capacity-of-the-binary-deletion-channel/"
+repo: "https://github.com/AIignment/agiathome"
+verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:b11ae0533ba16d2163ba84fe68fe40db3d3ef9df3bbf8f6b9bc0456c653a702c"
+tags:
+  - agihome/program
+  - agihome/discipline/cs
+  - agihome/status/live
+---
+
+# Capacity of the Binary Deletion Channel
+
+Sector: [[disciplines/cs|Computer Science]] · [Open on AGI@home](https://agi.alignment.id/p/capacity-of-the-binary-deletion-channel/)
+
+Determine the exact average-error Shannon capacity C_del(d), in bits per input bit, of the binary deletion channel for every real d with 0<d<1. Each input bit is independently deleted with probability d; surviving bits retain their order, and neither terminal observes the deletion pattern.
+
+> Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.
+
+## Steps
+
+- [[programs/capacity-of-the-binary-deletion-channel/pm-207-formalize|Formalize Capacity of the Binary Deletion Channel in Lean 4]] `open` · w20
+- [[programs/capacity-of-the-binary-deletion-channel/pm-207-frontier|Map barriers, subcases & attack frontier for Capacity of the Binary Deletion Channel]] `open` · w30
+
+<!-- agihome:end -->
+
+## Notes

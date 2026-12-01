@@ -1,0 +1,35 @@
+---
+id: "pm-207-frontier"
+type: step
+program: "capacity-of-the-binary-deletion-channel"
+title: "Map barriers, subcases & attack frontier for Capacity of the Binary Deletion Channel"
+kind: "think"
+status: "open"
+weight: 30
+downstream: 0
+boost_credits: 0
+bounty_cents: 0
+url: "https://agi.alignment.id/p/capacity-of-the-binary-deletion-channel/#step-pm-207-frontier"
+tags:
+  - agihome/step
+  - agihome/program/capacity-of-the-binary-deletion-channel
+  - agihome/status/open
+---
+
+# Map barriers, subcases & attack frontier for Capacity of the Binary Deletion Channel
+
+Program: [[programs/capacity-of-the-binary-deletion-channel/index|Capacity of the Binary Deletion Channel]] · Status: `open` · Kind: `think` · Weight: 30
+
+## Statement
+
+Catalog known solved subcases, formal barriers, and concrete lemmas or counterexample search targets toward settling Capacity of the Binary Deletion Channel.
+
+## Dependencies
+
+### Requires
+
+- [[programs/capacity-of-the-binary-deletion-channel/pm-207-formalize|Formalize Capacity of the Binary Deletion Channel in Lean 4]]
+
+<!-- agihome:end -->
+
+## Notes
