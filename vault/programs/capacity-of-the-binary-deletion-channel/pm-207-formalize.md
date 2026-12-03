@@ -29,6 +29,8 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Capacit
 ### Unlocks
 
 - [[programs/capacity-of-the-binary-deletion-channel/pm-207-frontier|Map barriers, subcases & attack frontier for Capacity of the Binary Deletion Channel]]
+- [[programs/capacity-of-the-binary-deletion-channel/frt_9a291a083612|Push the frontier: Capacity of the Binary Deletion Channel]]
+- [[programs/capacity-of-the-binary-deletion-channel/frt_040347a59ed8|Push the frontier: Capacity of the Binary Deletion Channel]]
 
 <!-- agihome:end -->
 

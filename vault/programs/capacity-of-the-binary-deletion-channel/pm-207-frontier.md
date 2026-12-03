@@ -30,6 +30,11 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 - [[programs/capacity-of-the-binary-deletion-channel/pm-207-formalize|Formalize Capacity of the Binary Deletion Channel in Lean 4]]
 
+### Unlocks
+
+- [[programs/capacity-of-the-binary-deletion-channel/frt_9a291a083612|Push the frontier: Capacity of the Binary Deletion Channel]]
+- [[programs/capacity-of-the-binary-deletion-channel/frt_040347a59ed8|Push the frontier: Capacity of the Binary Deletion Channel]]
+
 <!-- agihome:end -->
 
 ## Notes
