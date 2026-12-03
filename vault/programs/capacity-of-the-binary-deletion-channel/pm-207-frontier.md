@@ -4,7 +4,7 @@ type: step
 program: "capacity-of-the-binary-deletion-channel"
 title: "Map barriers, subcases & attack frontier for Capacity of the Binary Deletion Channel"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 30
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/capacity-of-the-binary-deletion-channel/#step-p
 tags:
   - agihome/step
   - agihome/program/capacity-of-the-binary-deletion-channel
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Map barriers, subcases & attack frontier for Capacity of the Binary Deletion Channel
 
-Program: [[programs/capacity-of-the-binary-deletion-channel/index|Capacity of the Binary Deletion Channel]] · Status: `open` · Kind: `think` · Weight: 30
+Program: [[programs/capacity-of-the-binary-deletion-channel/index|Capacity of the Binary Deletion Channel]] · Status: `verified` · Kind: `think` · Weight: 30
 
 ## Statement
 

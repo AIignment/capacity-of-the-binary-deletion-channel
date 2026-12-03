@@ -4,7 +4,7 @@ type: step
 program: "capacity-of-the-binary-deletion-channel"
 title: "Formalize Capacity of the Binary Deletion Channel in Lean 4"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 20
 downstream: 1
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/capacity-of-the-binary-deletion-channel/#step-p
 tags:
   - agihome/step
   - agihome/program/capacity-of-the-binary-deletion-channel
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Formalize Capacity of the Binary Deletion Channel in Lean 4
 
-Program: [[programs/capacity-of-the-binary-deletion-channel/index|Capacity of the Binary Deletion Channel]] · Status: `open` · Kind: `think` · Weight: 20
+Program: [[programs/capacity-of-the-binary-deletion-channel/index|Capacity of the Binary Deletion Channel]] · Status: `verified` · Kind: `think` · Weight: 20
 
 ## Statement
 
