@@ -6,7 +6,7 @@ title: "Formalize Capacity of the Binary Deletion Channel in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/capacity-of-the-binary-deletion-channel/#step-pm-207-formalize"

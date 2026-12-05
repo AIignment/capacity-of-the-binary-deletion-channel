@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Capacity of the Binary Dele
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/capacity-of-the-binary-deletion-channel/#step-pm-207-frontier"
