@@ -29,6 +29,8 @@ Determine the exact average-error Shannon capacity C_del(d), in bits per input b
 - [[programs/capacity-of-the-binary-deletion-channel/pm-207-frontier|Map barriers, subcases & attack frontier for Capacity of the Binary Deletion Channel]] `verified` · w30
 - [[programs/capacity-of-the-binary-deletion-channel/frt_9a291a083612|Push the frontier: Capacity of the Binary Deletion Channel]] `verified` · w60
 - [[programs/capacity-of-the-binary-deletion-channel/frt_040347a59ed8|Push the frontier: Capacity of the Binary Deletion Channel]] `verified` · w60
+- [[programs/capacity-of-the-binary-deletion-channel/frt_b8bebd112dbd|Push the frontier: Capacity of the Binary Deletion Channel]] `verified` · w60
+- [[programs/capacity-of-the-binary-deletion-channel/task_373a365a2f92e9c9|Sharpen the finite-length correction in the deletion continuity bound]] `verified` · w10
 
 <!-- agihome:end -->
 
