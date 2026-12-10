@@ -33,6 +33,10 @@ Determine the exact average-error Shannon capacity C_del(d), in bits per input b
 - [[programs/capacity-of-the-binary-deletion-channel/task_373a365a2f92e9c9|Sharpen the finite-length correction in the deletion continuity bound]] `verified` · w10
 - [[programs/capacity-of-the-binary-deletion-channel/frt_7bf4ee6b5b9c|Push the frontier: Capacity of the Binary Deletion Channel]] `verified` · w60
 - [[programs/capacity-of-the-binary-deletion-channel/task_f636110bbf753118|Give the two-block conditional boundary count for the deletion channel]] `verified` · w10
+- [[programs/capacity-of-the-binary-deletion-channel/frt_afa357158e43|Push the frontier: Capacity of the Binary Deletion Channel]] `verified` · w60
+- [[programs/capacity-of-the-binary-deletion-channel/task_b0253d91f3eb81f3|Solve the three-bit optimum at deletion probability one half by a cubic]] `verified` · w10
+- [[programs/capacity-of-the-binary-deletion-channel/task_4111bfc35d2bf5fd|Extend the algebraic optimum equation to rational deletion odds]] `verified` · w10
+- [[programs/capacity-of-the-binary-deletion-channel/task_281af52995af4fd9|Determine the large-deletion asymptotic orbit tilt]] `verified` · w10
 
 <!-- agihome:end -->
 

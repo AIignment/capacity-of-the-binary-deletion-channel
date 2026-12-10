@@ -6,7 +6,7 @@ title: "Formalize Capacity of the Binary Deletion Channel in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 7
+downstream: 11
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/capacity-of-the-binary-deletion-channel/#step-pm-207-formalize"
@@ -33,6 +33,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Capacit
 - [[programs/capacity-of-the-binary-deletion-channel/frt_040347a59ed8|Push the frontier: Capacity of the Binary Deletion Channel]]
 - [[programs/capacity-of-the-binary-deletion-channel/frt_b8bebd112dbd|Push the frontier: Capacity of the Binary Deletion Channel]]
 - [[programs/capacity-of-the-binary-deletion-channel/frt_7bf4ee6b5b9c|Push the frontier: Capacity of the Binary Deletion Channel]]
+- [[programs/capacity-of-the-binary-deletion-channel/frt_afa357158e43|Push the frontier: Capacity of the Binary Deletion Channel]]
 
 <!-- agihome:end -->
 

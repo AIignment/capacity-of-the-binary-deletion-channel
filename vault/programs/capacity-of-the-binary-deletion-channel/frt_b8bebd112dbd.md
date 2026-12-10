@@ -6,7 +6,7 @@ title: "Push the frontier: Capacity of the Binary Deletion Channel"
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 3
+downstream: 7
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/capacity-of-the-binary-deletion-channel/#step-frt_b8bebd112dbd"
@@ -37,6 +37,7 @@ Determine the exact average-error Shannon capacity C_del(d), in bits per input b
 
 - [[programs/capacity-of-the-binary-deletion-channel/task_373a365a2f92e9c9|Sharpen the finite-length correction in the deletion continuity bound]]
 - [[programs/capacity-of-the-binary-deletion-channel/frt_7bf4ee6b5b9c|Push the frontier: Capacity of the Binary Deletion Channel]]
+- [[programs/capacity-of-the-binary-deletion-channel/frt_afa357158e43|Push the frontier: Capacity of the Binary Deletion Channel]]
 
 <!-- agihome:end -->
 
